@@ -10,7 +10,7 @@ username: Shubham-Mohite7
 whoami: cs @ university of mumbai
 pronouns: he/him
 os: macOS
-languages: python, java, javascript ...
+languages: python, javascript, typescript, kotlin, java
 learning: ai/ml, OpenCV, computer vision, LLMs, web development
 location: mumbai
 hobbies: programming, gaming, doing techie things...
